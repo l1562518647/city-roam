@@ -89,3 +89,7 @@ GAME_URL=http://127.0.0.1:4173/ pnpm check:release
 - `src/systems` 负责输入、追踪相机、交互、任务、进度、天气及夜景。
 - `src/ui` 负责游戏界面、地图、触屏和性能统计。`tests` 与 `scripts` 负责自动化验证与发布。
 - 详见 [验收清单](docs/acceptance-checklist.md) 及 [架构与引擎迁移建议](docs/architecture.md)。
+
+## 许可
+
+本项目以 [MIT License](LICENSE) 开源，可自由使用、修改和分发，保留版权声明即可。依赖项 Three.js 同样采用 MIT 许可。

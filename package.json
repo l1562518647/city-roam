@@ -2,6 +2,7 @@
   "name": "city-roam",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "城市漫游 · 晴湾市，第三人称低多边形城市探索游戏",
   "type": "module",
   "packageManager": "pnpm@10.28.0",
