@@ -92,4 +92,4 @@ GAME_URL=http://127.0.0.1:4173/ pnpm check:release
 
 ## 许可
 
-本项目以 [GNU GPL v3](LICENSE) 或更新版本开源，Copyright (c) 2026 lijiawei。你可以自由使用、修改和再分发，但分发修改后的版本时须同样以 GPL 提供完整源码。依赖项 Three.js 采用 MIT 许可。
+本项目以 [MIT License](LICENSE) 开源，Copyright (c) 2026 lijiawei，可自由使用、修改和分发，保留版权声明即可。依赖项 Three.js 同样采用 MIT 许可。
