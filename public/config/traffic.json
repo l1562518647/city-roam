@@ -1,0 +1,16 @@
+{
+  "vehicle": {
+    "maxSpeed": 16,
+    "acceleration": 8,
+    "brakeForce": 18,
+    "turnSpeed": 2.2,
+    "followDistance": 6,
+    "stopDistance": 3
+  },
+  "pedestrian": {
+    "walkSpeed": 1.4,
+    "crosswalkSpeed": 1.65,
+    "avoidanceRadius": 2.5
+  },
+  "maxVisibleDistance": 220
+}

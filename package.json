@@ -1,0 +1,29 @@
+{
+  "name": "city-roam",
+  "version": "1.0.0",
+  "private": true,
+  "description": "城市漫游 · 晴湾市，第三人称低多边形城市探索游戏",
+  "type": "module",
+  "packageManager": "pnpm@10.28.0",
+  "engines": { "node": "^20.19.0 || >=22.12.0" },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "smoke": "node scripts/smoke.mjs",
+    "release": "pnpm test && pnpm build && node scripts/release.mjs",
+    "check:release": "node scripts/smoke.mjs --release"
+  },
+  "dependencies": {
+    "three": "^0.186.1"
+  },
+  "devDependencies": {
+    "@types/three": "^0.186.0",
+    "playwright-core": "^1.55.0",
+    "typescript": "~5.9.3",
+    "vite": "^8.2.1",
+    "vitest": "^4.1.0"
+  }
+}

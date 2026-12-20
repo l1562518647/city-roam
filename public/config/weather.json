@@ -1,0 +1,10 @@
+{
+  "startHour": 9.5,
+  "fogEnabled": true,
+  "fogNear": 50,
+  "fogFar": 368,
+  "raining": false,
+  "rainCount": 1450,
+  "rainSpeed": 18,
+  "windSpeed": 3.5
+}

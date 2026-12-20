@@ -1,0 +1,14 @@
+{
+  "seed": 4368,
+  "citySize": 800,
+  "blockSize": 100,
+  "roadWidth": 16,
+  "sidewalkWidth": 6,
+  "buildingHeightMin": 8,
+  "buildingHeightMax": 60,
+  "vehicleCount": 30,
+  "pedestrianCount": 60,
+  "trafficLightCycleSeconds": 30,
+  "dayLengthSeconds": 900,
+  "shadowRange": 80
+}

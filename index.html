@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#1b2a39" />
+    <title>城市漫游 · 晴湾市</title>
+    <link rel="icon" href="./pin.svg" />
+    <style>
+      * { box-sizing: border-box }
+      [hidden] { display: none !important }
+      body { margin: 0; overflow: hidden; font-family: 'Avenir Next','PingFang SC','Microsoft YaHei',sans-serif; background: #94dfff; color: #fff; }
+      #view { position: fixed; inset: 0; width: 100%; height: 100%; display:block; outline: none; touch-action: none; }
+      #loading { position: fixed; inset: 0; background: #102837; display: grid; place-content: center; text-align: center; z-index: 100; padding: 1em; }
+      #loading img { justify-self: center; width: 55px }
+      #loading strong { font-size: 30px; letter-spacing: .14em; margin: 10px 0 24px }
+      #loading progress { width: min(310px,80vw); height: 8px; accent-color: #ffcb44; justify-self:center }
+      #status { color: #d4e7f0; margin-top: 14px; font-size: 14px; max-width: 28em; line-height: 1.7 }
+    </style>
+  </head>
+  <body>
+    <canvas id="view" tabindex="0" aria-label="晴湾市三维街景"></canvas>
+    <main id="hud"></main>
+    <div id="loading" role="status">
+      <img src="./pin.svg" alt="" />
+      <strong>城市漫游</strong>
+      <progress id="progress" max="100" value="4"></progress>
+      <div id="status">正在前往晴湾市…</div>
+    </div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "visit_center_square",
+    "title": "前往中心广场",
+    "description": "沿云杉大道向北，穿过路口，在中心广场的金色标记处按 E 签到。",
+    "type": "reach_point",
+    "action": "中心广场签到",
+    "target": { "x": 0, "z": 0, "radius": 8 },
+    "reward": 100
+  },
+  {
+    "id": "collect_landmarks",
+    "title": "收集城市地标",
+    "description": "在五座地标旁按 E 盖章。可自由选择顺序，地图会标出尚未收集的地标。",
+    "type": "collect",
+    "action": "收集印章",
+    "targetCount": 5,
+    "reward": 200
+  },
+  {
+    "id": "drive_to_bus_station",
+    "title": "驾驶车辆到达公交站",
+    "description": "按 F 进入停放的汽车，开往晴湾公交站。在站前黄线内刹停，留在车内按 E 报到。",
+    "type": "drive_to_point",
+    "followGrid": true,
+    "action": "停车报到",
+    "target": { "x": 120, "z": -80, "radius": 10 },
+    "reward": 150
+  }
+]
